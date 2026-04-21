@@ -1,10 +1,10 @@
-# Proyecto Parcial II - Programación II
+# Proyecto Parcial II - ProgramaciÃ³n II
 
 ## Integrantes
 
 - Juan Sebastian Gonzalez Montenegro  
 - Luisa Fernanda Cabezas Angulo  
 
-## Descripción
+## DescripciÃ³n
 
-Este proyecto corresponde al parcial práctico de Programación II.
+Este proyecto corresponde al parcial prÃ¡ctico de ProgramaciÃ³n II.
